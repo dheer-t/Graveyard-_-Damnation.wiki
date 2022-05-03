@@ -4,3 +4,6 @@ the picture above is only accessible if the player chooses the blue/purple door.
 
 ![final boss arena](https://user-images.githubusercontent.com/72339641/166524088-48f9183b-c548-45f1-9341-426a9033ca3a.PNG)
 Here is a final boss arena, it can be accessed via the gold door, this contains an arena similar to the other picture above but the difference is that there are parkour and more verticality, as well as a boss locked into a cage. 
+
+here is a Yt link:
+https://www.youtube.com/watch?v=VnwFeam30R0
