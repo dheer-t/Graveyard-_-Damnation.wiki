@@ -1,0 +1,3 @@
+Add some general text explaining that you are playtesting to illuminate were to iterate and using a feedback form to gauge progress.
+Add a Key takeaways subheading. List them out with bullets. You can list good and bad things!
+Add an Iteration ideas subheading. In it, describe briefly how you could change the map to respond to the feedback. What do you think the biggest priorities are? You don't have to do all this, but it's still good to show you can come up with these types of iteration ideas.
