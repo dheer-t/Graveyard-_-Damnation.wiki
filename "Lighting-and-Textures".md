@@ -7,4 +7,4 @@ This is the very beginning of the map, where the player starts to dream. My ligh
 
 **## Picture 2 :**
 ![QSS 2021-07-08 5_10_2022 11_30_39 AM](https://user-images.githubusercontent.com/72339641/167680662-ade59a74-b557-45b6-8763-466e6e2223fa.png)
-This area is the graveyard, I have added some lighting, some of them have a pulse but most of them don't. I have added some torches and a crucifix light texture next to the graves. Some areas are unlit to keep it spooky. Lighting I used were Torches, Fluro and the light texture
+This area is the graveyard, I have added some lighting, some of them have a pulse but most of them don't. I have added some torches and a crucifix light texture next to the graves. Some areas are unlit to keep it spooky. The lighting I used was Torches, Fluro and the light texture. For the ground I added a grass texture, for the tombs I added a knight with a sword as it looked like a coffin and I added a red skybox but some reason in-game it didn't show up
